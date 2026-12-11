@@ -20,3 +20,6 @@ venv/
 
 .vercel
 .env*.local
+
+# Process notes are private; they live in the private workspace config
+docs/process-notes.md
